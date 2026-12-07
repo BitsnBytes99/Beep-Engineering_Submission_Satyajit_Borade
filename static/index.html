@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>JobFeed — Fresher Job Board</title>
+  <link rel="stylesheet" href="/static/styles.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container">
+      <h1>JobFeed</h1>
+      <p class="subtitle">Entry-level &amp; fresher roles sorted newest first</p>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="filters" aria-label="Job filters">
+      <div class="filter-group filter-search">
+        <label for="search-input">Role</label>
+        <input
+          id="search-input"
+          type="search"
+          placeholder="Search role (e.g. analyst, developer)"
+          autocomplete="off"
+        >
+      </div>
+
+      <div class="filter-group filter-city">
+        <label for="city-select">City</label>
+        <select id="city-select">
+          <option value="">All cities</option>
+        </select>
+      </div>
+
+      <div class="filter-actions">
+        <label class="checkbox-label" for="fresher-checkbox">
+          <input id="fresher-checkbox" type="checkbox" checked>
+          <span>Fresher only (0–1 yr)</span>
+        </label>
+
+        <button id="clear-btn" type="button" class="btn-secondary">Clear filters</button>
+      </div>
+    </section>
+
+    <div class="results-bar">
+      <p id="job-count" class="job-count" aria-live="polite">Loading jobs…</p>
+    </div>
+
+    <div id="status-box" class="status-box" role="status" hidden></div>
+    <section id="jobs-grid" class="jobs-grid" aria-label="Job listings"></section>
+  </main>
+
+  <script src="/static/app.js" defer></script>
+</body>
+</html>
