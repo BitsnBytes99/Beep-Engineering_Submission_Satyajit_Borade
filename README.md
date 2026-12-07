@@ -44,6 +44,8 @@ Works on platforms such as Render, Railway, or Fly.io with no database or extra 
 <img width="1277" height="656" alt="image" src="https://github.com/user-attachments/assets/d188dad5-d932-42e9-a205-5a892b16c85b" />
 <img width="1268" height="652" alt="image" src="https://github.com/user-attachments/assets/565dd645-500c-45af-9f6d-b6f1c63f1963" />
 <img width="1275" height="641" alt="image" src="https://github.com/user-attachments/assets/a2da64cd-63d4-4252-a1bc-b0737e72e3b7" />
+<img width="1271" height="651" alt="image" src="https://github.com/user-attachments/assets/35fb54ff-846e-4539-a534-392101cabe2b" />
+
 
 
 
