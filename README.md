@@ -41,7 +41,7 @@ Works on platforms such as Render, Railway, or Fly.io with no database or extra 
 - **Start command:** `uvicorn app:app --host 0.0.0.0 --port $PORT`
 - **Live:** `https://beep-engineering-submission-satyajit.onrender.com/`
 
-<img width="1211" height="532" alt="Screenshot 2026-12-07 154929" src="https://github.com/user-attachments/assets/2d017dde-db17-42b8-8832-a91a65a2ec40" />
+<img width="1277" height="656" alt="image" src="https://github.com/user-attachments/assets/d188dad5-d932-42e9-a205-5a892b16c85b" />
 <img width="1268" height="652" alt="image" src="https://github.com/user-attachments/assets/565dd645-500c-45af-9f6d-b6f1c63f1963" />
 <img width="1275" height="641" alt="image" src="https://github.com/user-attachments/assets/a2da64cd-63d4-4252-a1bc-b0737e72e3b7" />
 
