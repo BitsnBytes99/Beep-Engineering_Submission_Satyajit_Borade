@@ -39,3 +39,4 @@ Works on platforms such as Render, Railway, or Fly.io with no database or extra 
 
 - **Build command:** `pip install -r requirements.txt`
 - **Start command:** `uvicorn app:app --host 0.0.0.0 --port $PORT`
+- **Live:** `https://beep-engineering-submission-satyajit.onrender.com/`
